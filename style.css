@@ -1,0 +1,68 @@
+body{
+    background-image: url(recibo.jpg);
+    background-size: cover;
+    font-family: 'IBM Plex Mono', monospace;
+}
+hr{
+    border-top: 3px dashed black;
+}
+h1{
+    font-size: 70px;
+    text-align: center;
+    color: #7E8C69;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+h2{
+    font-size: 45px;
+    text-align: center;
+    color: #88a76c;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+P{
+    font-size: 26px;
+    width: 500px;
+    margin-left: 400px;
+    color: #88a76c;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3); 
+}
+td{
+    font-size: 30px;
+    color: #eb7788;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+table{
+    width: 720px;
+}
+.unwilling1, .unwilling2{
+    text-align: right;
+    width: 0px;
+}
+.centrar1, .centrar2{
+    text-align: center;
+    max-width: 500px;
+    margin-left: 500px;
+}
+img{
+    display: block;
+    margin: 0 auto;
+}
+main {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .receipt {
+    padding: 15px;
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
